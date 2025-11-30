@@ -1,0 +1,26 @@
+1. Create repo, clone it in local
+2. Create a virtual environment named 'Vehicle_Insurance' - conda create -n vehicle_insurance python=3.10
+3. Activate the virtual environment - conda activate vehicle_insurance
+
+ copy the provided requirements.txt file and do "pip install -r requirements.txt"
+
+4. create a project Template
+-> start execute:- template.py  
+-> required folder structure and palceholder 
+
+5. Package Management
+-> write a local setup setup.py then pyproject.toml files created
+
+6. verify local packages
+->:-pip list
+
+7. MongoDB setuo and Data Management.
+->:- sign MongoDB
+->:- create folder notebook and dataset, and create notebook mongoDB_demo.ipynb.
+
+8.Logging, Exception Handling, and EDA
+->:-Set Up Logging and Exception Handling
+Create logging and exception handling modules. Test them on a demo file demo.py.
+
+9.Exploratory Data Analysis (EDA) and Feature Engineering
+Analyze and engineer features in the EDA and Feature Engg notebook for further processing in the pipeline.
